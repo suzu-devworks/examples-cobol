@@ -74,7 +74,10 @@ obj/
 
 ## workspace
 [Tt]emp/
-/work/
-/output/
-/state/
+/work/*
+!/work/.gitkeep
+/output/*
+!/output/.gitkeep
+/state/*
+!/state/.gitkeep
 .DS_Store

@@ -7,10 +7,25 @@
 
 ## Project Structure
 
-- Application source code, libraries, and tests are located under the `/src` directory.
-- Copy clauses are shared in `/src/copies`.
-- Common libraries are shared in `/src/shared`.
-- Folders are organized by category and may contain multiple executable modules.
+Place COBOL programs in category directories under `src/`. Each category may contain multiple executable
+programs and its own `Makefile`.
+
+```text
+.
+|-- docs/                    # Coding conventions and integration scenario documentation
+|-- input/                   # Sample CSV inputs
+|-- output/                  # Generated reports (contents ignored by Git)
+|-- scripts/
+|   `-- integration/         # Integration scenario runner
+|       `-- tests/           # Integration scenario tests
+|-- src/                     # COBOL application sources and shared code
+|   |-- <categories>/        # COBOL programs grouped by category
+|   |-- _build-rules/        # Shared Makefile rules
+|   |-- copies/              # Shared copybooks
+|   `-- shared/              # Common COBOL libraries
+|-- state/                   # Persistent integration data (contents ignored by Git)
+`-- work/                    # Per-run integration work files (contents ignored by Git)
+```
 
 ## Architecture
 
