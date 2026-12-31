@@ -45,14 +45,17 @@ established by relevant examples. Existing examples are learning records; verify
 
 - Name paragraphs descriptively in uppercase with hyphens, such as `INITIALIZE-PROCESS` and `READ-IN1-FILE`.
   Keep program names and variable names consistent with the repository coding conventions.
-- Use level-01 groups instead of level-77 items for working storage. Group related data by purpose, such as
-  `WS-ARGS`, `WS-COUNTERS`, and `WS-IN1-REC`; a useful order is arguments, input definitions, output
-  definitions, then other working storage.
+- In working storage, group related data into meaningful level-`01` groups by purpose or use, such as
+  `WS-ARGS`, `WS-COUNTERS`, and `WS-IN1-REC`, instead of defining standalone level-77 items. A useful order
+  is arguments, input definitions, output definitions, then other working storage.
+- In working storage and other data definitions outside COPYBOOKs, start groups at level `01` and use
+  `05`, `10`, `15`, and so on for nested fields. Use `88` for condition names when appropriate.
 - Document key positions, field lengths, and required input ordering for sorting, grouping, and matching. Use
   one-based positions when describing positions to users.
 - Reuse COPYBOOKs for shared record layouts and constants. Use `COPY ... REPLACING` with placeholders such as
   `==:PREFIX:==` when names or prefixes need to differ.
-- Define a level-01 group at the COPYBOOK use site and begin working-storage COPYBOOK contents at level 03.
+- For data definitions in COPYBOOKs, begin at level `03`, then use `05`, `10`, `15`, and so on for nested
+  fields. Define the enclosing level-`01` group at the COPYBOOK use site, not inside the COPYBOOK.
   Set record length and padding at the use site, not inside a shared COPYBOOK.
 - Share repeated file-status and error-information definitions where appropriate, replacing prefixes so each
   file retains its own status.
