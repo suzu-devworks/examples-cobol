@@ -1,9 +1,10 @@
 ---
 name: cobol-programming
-description: >-
-  Use this skill whenever implementing, changing, or reviewing COBOL programs,
-  especially gnuCOBOL batch jobs that read, write, sort, group, match, separate, or transform records.
-  Follow documented conventions and build workflows, and verify behavior with representative inputs and outputs.
+description: |
+  Implement, change, and review COBOL programs against repository conventions and verified behavior.
+  Follow documented coding and build workflows, and check representative inputs, outputs, and exit statuses.
+  Use when implementing a COBOL program, changing or reviewing existing COBOL code, or working on GnuCOBOL
+  batch jobs that read, write, sort, group, match, separate, or transform records.
 ---
 
 # COBOL Programming
